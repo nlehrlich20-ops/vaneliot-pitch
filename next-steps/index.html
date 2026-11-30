@@ -193,6 +193,16 @@ h2{font-size:76px;line-height:1.04}
 body.end .top img{opacity:0}
 .top img{transition:opacity .6s var(--ease)}
 
+/* Zeitaufwand pro Schritt */
+.eff{display:inline-flex;align-items:center;gap:9px;font-family:var(--mono);font-size:15px;font-weight:500;letter-spacing:0;color:var(--t2);padding:6px 13px;border-radius:999px;background:#f7ff000d;box-shadow:inset 0 0 0 1px #f7ff0040;white-space:nowrap}
+.eff::before{content:"";width:7px;height:7px;border-radius:9px;background:var(--yellow);box-shadow:0 0 8px var(--yellow)}
+.eyebrow .eff{margin-left:6px}
+.m .eff{position:absolute;right:22px;top:50%;transform:translateY(-50%)}
+.step .eff{margin-top:20px}
+.sum{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;border-radius:20px;font-size:20px;color:var(--t3);background:#f7ff0008;box-shadow:inset 0 0 0 1px #f7ff0033}
+.sum b{font-family:var(--mono);font-size:20px;font-weight:500;color:var(--yellow)}
+.total{position:absolute;left:150px;right:150px;top:885px;text-align:center;font-size:28px;letter-spacing:-.012em;color:var(--t3)}
+.total b{color:var(--yellow);font-weight:510}
 </style>
 </head>
 <body>
@@ -218,10 +228,11 @@ body.end .top img{opacity:0}
       <p class="sub in" style="--d:.3s">Vier Schritte – und du weißt jederzeit, wo wir gerade stehen.</p>
     </div>
     <div class="mini4">
-      <div class="m in" style="--d:.4s"><span class="n">01</span><b>Onboarding-Unterlagen</b><span class="t">Einen Tag nach Unterschrift</span></div>
-      <div class="m in" style="--d:.5s"><span class="n">02</span><b>Onboarding-Call</b><span class="t">Daten durchgehen &amp; verfeinern</span></div>
-      <div class="m in" style="--d:.6s"><span class="n">03</span><b>Funnel &amp; Ad-Copies</b><span class="t">Parallel</span></div>
-      <div class="m main in" style="--d:.75s"><span class="n">04</span><b>Dreh, Produktion &amp; Setup</b><span class="t">Danach: live</span><span class="pill">Launch</span></div>
+      <div class="m in" style="--d:.4s"><span class="n">01</span><b>Onboarding-Unterlagen</b><span class="t">Einen Tag nach Unterschrift</span><span class="eff">ca. 30 Min.</span></div>
+      <div class="m in" style="--d:.5s"><span class="n">02</span><b>Onboarding-Call</b><span class="t">Daten durchgehen &amp; verfeinern</span><span class="eff">ca. 45 Min.</span></div>
+      <div class="m in" style="--d:.6s"><span class="n">03</span><b>Funnel &amp; Ad-Copies</b><span class="t">Parallel</span><span class="eff">ca. 15 Min.</span></div>
+      <div class="m main in" style="--d:.75s"><span class="n">04</span><b>Dreh, Produktion &amp; Setup</b><span class="t">Danach: live</span><span class="pill">Launch</span><span class="eff">ca. 2 Std.</span></div>
+      <div class="sum in" style="--d:.9s">Dein Aufwand bis zum Launch<b>ca. 3,5 Std.</b></div>
     </div>
   </section>
 
@@ -234,17 +245,18 @@ body.end .top img{opacity:0}
     </div>
     <div class="track"><span class="fillT"></span></div>
     <div class="row4">
-      <div class="step in" data-f="1"><span class="node"></span><span class="num">01</span><h3>Onboarding-Unterlagen &amp; Call-Termin</h3><p>Einen Tag nach der Unterschrift</p></div>
-      <div class="step in" data-f="2"><span class="node"></span><span class="num">02</span><h3>Onboarding-Call</h3><p>Alle Angaben durchgehen und verfeinern</p></div>
-      <div class="step in" data-f="3"><span class="node"></span><span class="num">03</span><h3>Funnel &amp; Ad-Copies</h3><p>Beides startet gleichzeitig</p></div>
-      <div class="step in" data-f="4"><span class="node"></span><span class="num">04</span><h3>Dreh, Produktion &amp; Meta-Setup</h3><p>Danach gehen die Kampagnen live</p></div>
+      <div class="step in" data-f="1"><span class="node"></span><span class="num">01</span><h3>Onboarding-Unterlagen &amp; Call-Termin</h3><p>Einen Tag nach der Unterschrift</p><span class="eff">Dein Aufwand ca. 30 Min.</span></div>
+      <div class="step in" data-f="2"><span class="node"></span><span class="num">02</span><h3>Onboarding-Call</h3><p>Alle Angaben durchgehen und verfeinern</p><span class="eff">Dein Aufwand ca. 45 Min.</span></div>
+      <div class="step in" data-f="3"><span class="node"></span><span class="num">03</span><h3>Funnel &amp; Ad-Copies</h3><p>Beides startet gleichzeitig</p><span class="eff">Dein Aufwand ca. 15 Min.</span></div>
+      <div class="step in" data-f="4"><span class="node"></span><span class="num">04</span><h3>Dreh, Produktion &amp; Meta-Setup</h3><p>Danach gehen die Kampagnen live</p><span class="eff">Dein Aufwand ca. 2 Std.</span></div>
     </div>
+    <div class="total in" data-f="4">Dein Aufwand bis zum Launch: <b>ca. 3,5 Stunden</b>, davon rund 2 Stunden Dreh.</div>
   </section>
 
   <!-- 03 SCHRITT 1 -->
   <section class="slide" id="s3" data-chap="Schritt 01" data-steps="2">
     <div class="text">
-      <div class="eyebrow in" style="--d:.05s"><span class="tag">Schritt 01</span>Einen Tag nach der Unterschrift</div>
+      <div class="eyebrow in" style="--d:.05s"><span class="tag">Schritt 01</span>Einen Tag nach der Unterschrift<span class="eff">Dein Aufwand: ca. 30 Min.</span></div>
       <h2 class="in" style="--d:.12s">Du bekommst alles fürs Onboarding.</h2>
       <p class="sub in" style="--d:.24s">Einen Tag nach unserer Unterschrift senden wir dir <span class="hl">alle Unterlagen zum Onboarding</span> – und vereinbaren direkt den Onboarding-Call.</p>
     </div>
@@ -263,7 +275,7 @@ body.end .top img{opacity:0}
   <!-- 04 SCHRITT 2 -->
   <section class="slide" id="s4" data-chap="Schritt 02" data-steps="1">
     <div class="text">
-      <div class="eyebrow in" style="--d:.05s"><span class="tag">Schritt 02</span>Onboarding-Call</div>
+      <div class="eyebrow in" style="--d:.05s"><span class="tag">Schritt 02</span>Onboarding-Call<span class="eff">Dein Aufwand: ca. 45 Min.</span></div>
       <h2 class="in" style="--d:.12s">Wir gehen alles gemeinsam durch.</h2>
       <p class="sub in" style="--d:.24s">Im Onboarding-Call gehen wir einmal über <span class="hl">alle angegebenen Daten</span> – und verfeinern sie gemeinsam.</p>
     </div>
@@ -282,7 +294,7 @@ body.end .top img{opacity:0}
   <!-- 05 SCHRITT 3 -->
   <section class="slide" id="s5" data-chap="Schritt 03" data-steps="1">
     <div class="text wide">
-      <div class="eyebrow in" style="--d:.05s"><span class="tag">Schritt 03</span>Basierend auf dem Onboarding</div>
+      <div class="eyebrow in" style="--d:.05s"><span class="tag">Schritt 03</span>Basierend auf dem Onboarding<span class="eff">Dein Aufwand: ca. 15 Min. Freigabe</span></div>
       <h2 class="in" style="--d:.12s">Zwei Dinge <span class="y">gleichzeitig.</span></h2>
     </div>
     <div class="lanes">
@@ -305,7 +317,7 @@ body.end .top img{opacity:0}
   <!-- 06 SCHRITT 4 -->
   <section class="slide" id="s6" data-chap="Schritt 04" data-steps="4">
     <div class="text wide">
-      <div class="eyebrow in" style="--d:.05s"><span class="tag">Schritt 04</span>Vom Skript zur fertigen Kampagne</div>
+      <div class="eyebrow in" style="--d:.05s"><span class="tag">Schritt 04</span>Vom Skript zur fertigen Kampagne<span class="eff">Dein Aufwand: ca. 2 Std. Dreh</span></div>
       <h2 class="in" style="--d:.12s">Drehen, schneiden, live.</h2>
     </div>
     <div class="chain">
